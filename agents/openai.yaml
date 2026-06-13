@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anti Desk Reject"
+  short_description: "Hard-gate audit for scholarly submissions"
+  default_prompt: "Use $anti-desk-reject to audit my manuscript for venue-specific desk-reject risks."
